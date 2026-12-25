@@ -1,0 +1,13 @@
+{
+  "name": "unrush",
+  "owner": {
+    "name": "smhndz"
+  },
+  "plugins": [
+    {
+      "name": "unrush",
+      "source": "./",
+      "description": "When you ask a question, your agent answers it instead of editing your code."
+    }
+  ]
+}
