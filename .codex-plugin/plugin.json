@@ -1,0 +1,42 @@
+{
+  "name": "unrush",
+  "version": "0.2.0",
+  "description": "When you ask a question, your agent answers it instead of editing your code.",
+  "author": {
+    "name": "smhndz",
+    "url": "https://github.com/smhndz"
+  },
+  "homepage": "https://github.com/smhndz/unrush",
+  "repository": "https://github.com/smhndz/unrush",
+  "license": "MIT",
+  "keywords": [
+    "questions",
+    "guardrails",
+    "intent",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "Unrush",
+    "shortDescription": "Answers questions before it edits",
+    "longDescription": "When your message is only a question, Unrush holds back file edits so the agent answers first and asks before it changes anything.",
+    "developerName": "smhndz",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Why is this function slow?",
+      "Would Redis be better here?"
+    ],
+    "websiteURL": "https://github.com/smhndz/unrush",
+    "supportURL": "https://github.com/smhndz/unrush/issues",
+    "brandColor": "#FFCF1A",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

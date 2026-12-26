@@ -1,0 +1,30 @@
+{
+  "description": "Answers questions before it edits",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

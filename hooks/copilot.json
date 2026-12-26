@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "unrush",
+  "version": "0.2.0",
+  "description": "When you ask a question, your agent answers it instead of editing your code.",
+  "author": {
+    "name": "smhndz",
+    "url": "https://github.com/smhndz"
+  },
+  "homepage": "https://github.com/smhndz/unrush",
+  "repository": "https://github.com/smhndz/unrush",
+  "license": "MIT",
+  "keywords": [
+    "questions",
+    "guardrails",
+    "intent",
+    "workflow"
+  ],
+  "displayName": "Unrush",
+  "logo": "assets/icon.svg",
+  "skills": "./skills/",
+  "hooks": "./hooks/cursor.json"
+}

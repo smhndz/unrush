@@ -19,7 +19,9 @@
 
 ## التثبيت
 
-تحتاج Python 3.8 أو أحدث. في Claude Code:
+تحتاج Python 3.8 أو أحدث.
+
+**Claude Code**
 
 </div>
 
@@ -30,7 +32,85 @@
 
 <div dir="rtl">
 
-في Codex وغيره (تعليمات فقط بدون منع، ولم أجربها هناك بعد):
+**Codex**
+
+</div>
+
+```bash
+codex plugin marketplace add smhndz/unrush
+codex plugin add unrush@unrush
+```
+
+<div dir="rtl">
+
+شغّل Codex واكتب `/hooks` ووافق على الـ hooks مرة واحدة. قبل ذلك لا تعمل.
+
+**Cursor**
+
+</div>
+
+```bash
+git clone https://github.com/smhndz/unrush "$HOME/.cursor/plugins/local/unrush"
+```
+
+<div dir="rtl">
+
+ثم أعد تحميل النافذة.
+
+**Antigravity CLI**
+
+</div>
+
+```bash
+agy plugin install https://github.com/smhndz/unrush
+```
+
+<div dir="rtl">
+
+**GitHub Copilot CLI**
+
+</div>
+
+```bash
+copilot plugin marketplace add smhndz/unrush
+copilot plugin install unrush@unrush
+```
+
+<div dir="rtl">
+
+**OpenCode 2**
+
+</div>
+
+```bash
+opencode plugin add github:smhndz/unrush
+```
+
+<div dir="rtl">
+
+**OpenCode 1**  
+في ملف `opencode.json`:
+
+</div>
+
+```json
+{ "plugin": ["unrush@git+https://github.com/smhndz/unrush.git"] }
+```
+
+<div dir="rtl">
+
+**Pi**
+
+</div>
+
+```bash
+pi install git:github.com/smhndz/unrush
+```
+
+<div dir="rtl">
+
+**Gemini CLI و Windsurf و Kimi Code وغيرها**  
+المهارة بدون hooks:
 
 </div>
 
@@ -39,6 +119,16 @@ npx skills add smhndz/unrush
 ```
 
 <div dir="rtl">
+
+### ماذا يعمل وأين
+
+| البرنامج | ماذا تفعل فيه | جُرّبت |
+|---|---|---|
+| Claude Code و Codex و Copilot CLI و Antigravity CLI و OpenCode 1 و 2 و Pi | توقف التعديل | نعم |
+| Cursor | نفس الشيء بحسب توثيقه | ليس بعد |
+| Gemini CLI وغيره | تعليمات فقط، ولا يوقَف شيء | التثبيت فقط |
+
+"جُرّبت" تعني: في البرنامج الحقيقي على ويندوز، مع ردود مكتوبة مسبقاً بدل النموذج. سألت سؤالاً وجعلته يحاول التعديل ثم نظرت إلى الملف. لم تُجرّب على macOS و Linux بعد.
 
 إذا ظنّ طلبك سؤالاً، اكتب "نعم" ويكمل. التفاصيل في [النسخة الإنكليزية](README.md). الرخصة MIT.
 

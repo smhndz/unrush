@@ -3,7 +3,7 @@
 <p align="center"><b>You ask a question, your coding agent answers it. Your files stay as they are.</b></p>
 
 <p align="center">
-  <a href="#install"><img src="https://img.shields.io/badge/Claude_Code-plugin-d97757" alt="Claude Code plugin"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_%7C_Codex_%7C_Antigravity_%7C_Copilot_%7C_OpenCode_%7C_Pi-d97757" alt="Works in Claude Code, Codex, Antigravity, Copilot, OpenCode and Pi"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f6feb" alt="License: MIT"></a>
 </p>
 
@@ -41,11 +41,71 @@ Needs Python 3.8 or newer.
 /plugin install unrush@unrush
 ```
 
-**Codex and other agents** (instructions only, nothing is held back; not tested in Codex yet)
+**Codex**
+
+```bash
+codex plugin marketplace add smhndz/unrush
+codex plugin add unrush@unrush
+```
+
+Start Codex, type `/hooks` and trust the hooks once. Until then they do not run.
+
+**Cursor**
+
+```bash
+git clone https://github.com/smhndz/unrush "$HOME/.cursor/plugins/local/unrush"
+```
+
+Then reload the window.
+
+**Antigravity CLI**
+
+```bash
+agy plugin install https://github.com/smhndz/unrush
+```
+
+**GitHub Copilot CLI**
+
+```bash
+copilot plugin marketplace add smhndz/unrush
+copilot plugin install unrush@unrush
+```
+
+**OpenCode 2**
+
+```bash
+opencode plugin add github:smhndz/unrush
+```
+
+**OpenCode 1**  
+In `opencode.json`:
+
+```json
+{ "plugin": ["unrush@git+https://github.com/smhndz/unrush.git"] }
+```
+
+**Pi**
+
+```bash
+pi install git:github.com/smhndz/unrush
+```
+
+**Gemini CLI, Windsurf, Kimi Code and others**  
+The skill without the hooks:
 
 ```bash
 npx skills add smhndz/unrush
 ```
+
+### What works where
+
+| Agent | What it does there | Tried |
+|---|---|---|
+| Claude Code, Codex, Copilot CLI, Antigravity CLI, OpenCode 1 and 2, Pi | Holds edits back | yes |
+| Cursor | The same, going by its documentation | not yet |
+| Gemini CLI and others | Instructions only. Nothing is held back. | only that it installs |
+
+"Tried" means: in the real program, on Windows, with scripted replies in place of a model. I asked a question, had it try to edit, and looked at the file afterwards. macOS and Linux are not tried yet. If it does not work for you, please [open an issue](https://github.com/smhndz/unrush/issues).
 
 ## How it decides
 

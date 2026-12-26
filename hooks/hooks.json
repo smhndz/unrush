@@ -1,12 +1,12 @@
 {
-  "description": "When you ask a question, your agent answers it instead of editing your code.",
+  "description": "Answers questions before it edits",
   "hooks": {
     "UserPromptSubmit": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.sh\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.cmd\"",
             "timeout": 15
           }
         ]
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.sh\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.cmd\"",
             "timeout": 15
           }
         ]

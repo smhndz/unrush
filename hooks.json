@@ -1,0 +1,23 @@
+{
+  "unrush": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "\"./hooks/run.cmd\" antigravity",
+        "timeout": 15
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"./hooks/run.cmd\" antigravity",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
