@@ -1,6 +1,6 @@
-<div dir="rtl">
+<h1 align="center"><img src="assets/cover.png" alt="غلاف أصفر: كلمة unrush تتباطأ وتقف أمام علامة استفهام"></h1>
 
-# unrush
+<div dir="rtl">
 
 **تسأل سؤالاً، فيجيبك الذكاء الاصطناعي ولا يغيّر ملفاتك.** [English](README.md)
 
@@ -41,5 +41,15 @@ npx skills add smhndz/unrush
 <div dir="rtl">
 
 إذا ظنّ طلبك سؤالاً، اكتب "نعم" ويكمل. التفاصيل في [النسخة الإنكليزية](README.md). الرخصة MIT.
+
+## من نفس المجموعة
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>تحفظ شروطك</td>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>تكشف الأخطاء المخفية</td>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+  </tr>
+</table>
 
 </div>
