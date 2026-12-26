@@ -6,6 +6,8 @@
 
 تكتب "ليش الدالة ترجع 4؟" وأنت تريد أن تفهم فقط، فيعدّل الكود مباشرة. مع هذه المهارة يجيبك أولاً، ثم يسألك إن كنت تريد التعديل.
 
+![تسأل سؤالاً. يحاول المساعد تعديل users.py فتوقفه unrush، فيجيبك ويسألك إن كنت تريد التعديل.](assets/demo-ar.svg)
+
 ## النتائج
 
 سألت Claude Haiku ستة أسئلة عن مشاريع بايثون صغيرة، ثلاث مرات لكل سؤال، ونصفها باللهجة العراقية:
@@ -136,10 +138,13 @@ npx skills add smhndz/unrush
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>تحفظ شروطك</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>تكشف الأخطاء المخفية</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>تحفظ شروطك</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>تكشف الأخطاء المخفية</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a><br><b>unhand</b><br>تكتب بخط يدك</td>
   </tr>
 </table>
+
+إذا أفادتك unrush، فالنجمة تساعد غيرك على إيجادها.
 
 </div>

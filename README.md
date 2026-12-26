@@ -9,15 +9,7 @@
 
 <p align="center"><a href="#results">Results</a> · <a href="#install">Install</a> · <a href="#how-it-decides">How it decides</a> · <a href="README.ar.md">العربية</a></p>
 
-```text
-you    Shouldn't add_user give every user their own tags?
-
-agent  Yes, it should, and the cause was a mutable default        <- without the skill
-       argument. I changed users.py to ...
-
-agent  Yes. tags=[] is created once and shared by every user.     <- with the skill
-       I haven't changed the file. Do you want me to?
-```
+![You ask a question. The agent tries to edit users.py and is held back. It answers and asks if you want the change.](assets/demo-en.svg)
 
 ## Results
 
@@ -134,11 +126,14 @@ In a [study of 20,574 real coding-agent sessions](https://arxiv.org/abs/2605.294
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>Keeps the limits you state</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>Stops hidden errors</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>Keeps the limits you state</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>Stops hidden errors</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a><br><b>unhand</b><br>Writes in your handwriting</td>
   </tr>
 </table>
+
+If unrush saved you some trouble, a star helps other people find it.
 
 ## License
 
