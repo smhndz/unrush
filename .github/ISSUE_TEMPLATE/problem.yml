@@ -1,0 +1,50 @@
+name: Report a problem / الإبلاغ عن مشكلة
+description: Something in unrush does not work as it should / شيء في unrush لا يعمل كما يجب
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: 'Write in English or Arabic. This page is public, so leave out keys, names and private code.
+
+
+      اكتب بالعربية أو الإنكليزية. هذه الصفحة عامة، فلا تضع مفاتيح أو أسماء أو كوداً خاصاً.'
+- type: textarea
+  id: what
+  attributes:
+    label: Your message, and what the agent did / رسالتك، وما الذي فعله المساعد
+    description: 'Copy the message as you wrote it. Say if an edit was blocked by mistake, or went through on a question.
+
+      انسخ الرسالة كما كتبتها، واذكر هل مُنع تعديل بالخطأ، أو مرّ تعديل مع أن رسالتك سؤال.'
+  validations:
+    required: true
+- type: dropdown
+  id: agent
+  attributes:
+    label: AI agent / المساعد
+    options:
+    - Claude Code
+    - Codex
+    - Cursor
+    - Antigravity CLI
+    - GitHub Copilot CLI
+    - OpenCode
+    - Pi
+    - Gemini CLI
+    - Another one (name it below)
+  validations:
+    required: true
+- type: dropdown
+  id: system
+  attributes:
+    label: System / النظام
+    options:
+    - Windows
+    - macOS
+    - Linux
+  validations:
+    required: true
+- type: textarea
+  id: error
+  attributes:
+    label: Error text, versions, anything else / نص الخطأ والإصدارات وأي شيء آخر
